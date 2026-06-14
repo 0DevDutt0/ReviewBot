@@ -1,0 +1,62 @@
+# ── Secrets & config ────────────────────────────────────────────────
+.env
+
+# ── Generated outputs ────────────────────────────────────────────────
+report.md
+reports/
+*.db
+*.db-shm
+*.db-wal
+
+# ── Python build / bytecode ──────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+MANIFEST
+__pypackages__/
+
+# ── Virtual environments ─────────────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+
+# ── Test & lint caches ───────────────────────────────────────────────
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# ── Logs ─────────────────────────────────────────────────────────────
+*.log
+
+# ── Temporary / pyvis HTML graphs ────────────────────────────────────
+*.html
+tmp/
+
+# ── Personal / project-local files ───────────────────────────────────
+info.odt
+*.odt
+
+# ── IDE & editor ─────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ── Claude Code workspace settings ───────────────────────────────────
+.claude/
+
+# ── OS noise ─────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
